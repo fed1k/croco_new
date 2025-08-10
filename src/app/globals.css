@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@font-face {
+  font-family: 'Arista Pro Bold';
+  src: url('/fonts/Arista-Pro-Alternate-Bold-trial.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+.arista-font {
+  font-family: 'Arista Pro Bold', sans-serif;
+}
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: sans-serif;
+}
+
+.bg-greenish {
+  background-color: #2dd4bfff;
+}
+
+.bg-grayish {
+  background-color: #374151ff;
+}
+
+.flatpickr-day.selected {
+  background-color: #FF5A5FFF !important; /* teal color or your choice */
+}
+
+@media screen and (max-width: 500px) {
+  .merchants-div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .last-ops {
+    flex-direction: column;
+    gap: 8px;
+    align-items: start;
+  }
+
+  .small-btn {
+    display: none;
+  }
+}
+
